@@ -1,0 +1,86 @@
+# Package index
+
+## All functions
+
+- [`OlinkAssay`](https://guthridge-informatics.github.io/OlinkAssay/reference/OlinkAssay.md)
+  : OlinkAssay
+- [`OlinkAssayFromDisk()`](https://guthridge-informatics.github.io/OlinkAssay/reference/OlinkAssayFromDisk.md)
+  : OlinkAssayFromDisk
+- [`OlinkAssayFromNPX()`](https://guthridge-informatics.github.io/OlinkAssay/reference/OlinkAssayFromNPX.md)
+  : OlinkAssayFromNPX
+- [`QCPlot()`](https://guthridge-informatics.github.io/OlinkAssay/reference/QCPlot.md)
+  : QCPlot
+- [`SampleAssayQC()`](https://guthridge-informatics.github.io/OlinkAssay/reference/SampleAssayQC.md)
+  : SampleAssayQC
+- [`assay()`](https://guthridge-informatics.github.io/OlinkAssay/reference/assay.md)
+  : assay
+- [`batchCorrection()`](https://guthridge-informatics.github.io/OlinkAssay/reference/batchCorrection.md)
+  : batchCorrection
+- [`batchCorrectionUMAP()`](https://guthridge-informatics.github.io/OlinkAssay/reference/batchCorrectionUMAP.md)
+  : batchCorrectionUMAP
+- [`batch_correction()`](https://guthridge-informatics.github.io/OlinkAssay/reference/batch_correction.md)
+  : batch_correction
+- [`colData()`](https://guthridge-informatics.github.io/OlinkAssay/reference/colData.md)
+  : colData
+- [`concat()`](https://guthridge-informatics.github.io/OlinkAssay/reference/concat.md)
+  : concat
+- [`ctrl_ref()`](https://guthridge-informatics.github.io/OlinkAssay/reference/ctrl_ref.md)
+  : ctrl_ref
+- [`.extract_dfs()`](https://guthridge-informatics.github.io/OlinkAssay/reference/dot-extract_dfs.md)
+  : .extract_dfs
+- [`.unique_rowvals()`](https://guthridge-informatics.github.io/OlinkAssay/reference/dot-unique_rowvals.md)
+  : .unique_rowvals
+- [`generate_performance_report()`](https://guthridge-informatics.github.io/OlinkAssay/reference/generate_performance_report.md)
+  : generate_performance_report
+- [`global_ref()`](https://guthridge-informatics.github.io/OlinkAssay/reference/global_ref.md)
+  : global_ref
+- [`graph_umap()`](https://guthridge-informatics.github.io/OlinkAssay/reference/graph_umap.md)
+  : graph_umap
+- [`import_manifest()`](https://guthridge-informatics.github.io/OlinkAssay/reference/import_manifest.md)
+  : import_manifest
+- [`import_olink_data()`](https://guthridge-informatics.github.io/OlinkAssay/reference/import_olink_data.md)
+  : import_olink_data
+- [`level2Process()`](https://guthridge-informatics.github.io/OlinkAssay/reference/level2Process.md)
+  : level2Process
+- [`median_correction()`](https://guthridge-informatics.github.io/OlinkAssay/reference/median_correction.md)
+  : median_correction
+- [`multifile_write()`](https://guthridge-informatics.github.io/OlinkAssay/reference/multifile_write.md)
+  : multifile_write
+- [`normalization_check()`](https://guthridge-informatics.github.io/OlinkAssay/reference/normalization_check.md)
+  : normalization_check
+- [`olink_lvl1()`](https://guthridge-informatics.github.io/OlinkAssay/reference/olink_lvl1.md)
+  : olink_lvl1
+- [`olink_lvl2()`](https://guthridge-informatics.github.io/OlinkAssay/reference/olink_lvl2.md)
+  : olink_lvl2
+- [`olink_lvl2_prep()`](https://guthridge-informatics.github.io/OlinkAssay/reference/olink_lvl2_prep.md)
+  : olink_lvl2_prep
+- [`olink_qc()`](https://guthridge-informatics.github.io/OlinkAssay/reference/olink_qc.md)
+  : olink_qc
+- [`olink_reader()`](https://guthridge-informatics.github.io/OlinkAssay/reference/olink_reader.md)
+  : olink_reader
+- [`optimize_min_dist()`](https://guthridge-informatics.github.io/OlinkAssay/reference/optimize_min_dist.md)
+  : optimize_min_dist
+- [`optimize_n_neighbor()`](https://guthridge-informatics.github.io/OlinkAssay/reference/optimize_n_neighbor.md)
+  : optimize_n_neighbor
+- [`optimize_spread()`](https://guthridge-informatics.github.io/OlinkAssay/reference/optimize_spread.md)
+  : optimize_spread
+- [`pca_to_umap()`](https://guthridge-informatics.github.io/OlinkAssay/reference/pca_to_umap.md)
+  : pca_to_umap
+- [`plot_qc()`](https://guthridge-informatics.github.io/OlinkAssay/reference/plot_qc.md)
+  : plot_qc
+- [`retrieveAssayQC()`](https://guthridge-informatics.github.io/OlinkAssay/reference/retrieveAssayQC.md)
+  : retrieveAssayQC
+- [`retrieveSampleQC()`](https://guthridge-informatics.github.io/OlinkAssay/reference/retrieveSampleQC.md)
+  : retrieveSampleQC
+- [`rowData()`](https://guthridge-informatics.github.io/OlinkAssay/reference/rowData.md)
+  : rowData
+- [`scaleNPX()`](https://guthridge-informatics.github.io/OlinkAssay/reference/scaleNPX.md)
+  : scaleNPX
+- [`setup_sdp()`](https://guthridge-informatics.github.io/OlinkAssay/reference/setup_sdp.md)
+  : setup_sdp
+- [`umap_groups()`](https://guthridge-informatics.github.io/OlinkAssay/reference/umap_groups.md)
+  : umap_groups
+- [`umap_snn()`](https://guthridge-informatics.github.io/OlinkAssay/reference/umap_snn.md)
+  : umap_snn
+- [`vst_to_pca()`](https://guthridge-informatics.github.io/OlinkAssay/reference/vst_to_pca.md)
+  : vst_to_pca

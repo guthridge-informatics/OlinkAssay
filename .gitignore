@@ -1,0 +1,8 @@
+all.R
+2026-06-30_ABC_preEVADE_qc.R
+*.csv
+*.xlsx
+*.RDS
+**/*.parquet
+.uvr/
+example/
