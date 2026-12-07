@@ -1,6 +1,7 @@
 [project]
 name = "olinkqc"
-r_version = "4.6.1"
+r_version = "4.6.2"
+bioc_version = "3.24"
 
 [dependencies]
 airway = "*"

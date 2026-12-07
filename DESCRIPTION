@@ -15,7 +15,7 @@ Roxygen: list(markdown = TRUE)
 Config/roxygen2/version: 8.1.0
 Config/testthat/edition: 3
 NeedsCompilation: no
-URL: https://github.com/guthridge-informatics/OlinkAssay
+URL: https://github.com/guthridge-informatics/OlinkAssay, https://guthridge-informatics.github.io/OlinkAssay/
 BugReports: https://github.com/guthridge-informatics/OlinkAssay/issues
 Language: en-US
 Imports: 
